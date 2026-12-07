@@ -1,0 +1,4 @@
+# Nunca publicar credenciales reales ni archivos temporales.
+/app/credenciales.local.php
+*.log
+/vendor/

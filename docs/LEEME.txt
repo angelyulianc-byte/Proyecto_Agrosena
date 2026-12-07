@@ -1,0 +1,32 @@
+PROYECTO: ADSO - VENTAS E INVENTARIO - GUIA 01/12
+=================================================
+1. Extrae esta carpeta en C:\ADSO\crud_ventas_adso
+2. Abre CMD y entra con: cd /d C:\ADSO\crud_ventas_adso
+3. Comprueba: C:\php85\php.exe -v
+4. Ejecuta: C:\php85\php.exe -S 127.0.0.1:8000 -t public
+5. Abre: http://127.0.0.1:8000
+6. Pulsa "Comprobar comunicacion": el navegador consulta /api/estado.php
+7. Deten el servidor con Ctrl+C
+
+Esta guia NO CREA la base de datos ni el rol de PostgreSQL.
+Base acordada: crud. Rol propietario de PostgreSQL: adminadso.
+Su creación se realizará en la Guía 2; conexión PDO en la Guía 3.
+No usar los ejemplos como un sistema de ventas real: son un prototipo académico.
+
+Bootstrap 5.3.9 se carga desde el CDN jsDelivr y requiere INTERNET.
+Rutas relevantes:
+- app/config.php: nombres y zona horaria, sin contraseñas.
+- app/funciones.php: escapado básico de texto.
+- public/index.php: interfaz web.
+- public/api/estado.php: respuesta JSON para la prueba de fetch.
+- public/assets/css/estilos.css: apariencia.
+- public/assets/js/app.js: reloj, tema y fetch.
+
+Fuentes oficiales:
+https://www.php.net/manual/es/install.windows.manual.php
+https://www.php.net/manual/es/features.commandline.webserver.php
+https://www.postgresql.org/download/windows/
+https://www.postgresql.org/docs/18/app-psql.html
+https://www.postgresql.org/docs/18/app-pg-isready.html
+https://getbootstrap.com/docs/5.3/getting-started/introduction/
+https://developer.mozilla.org/es/docs/Web/API/Fetch_API/Using_Fetch

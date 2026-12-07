@@ -1,0 +1,9 @@
+.auth-body { background: radial-gradient(circle at 10% 8%, #dcebe8, #f5f7fb 58%); }
+.auth-layout { max-width: 940px; border-radius: 24px; box-shadow: 0 20px 65px rgba(23,44,55,.14); }
+.auth-intro { background: linear-gradient(150deg, #113a49 0%, #1e6170 65%, #247b82 100%); color: white; min-height: 480px; }
+.auth-logo { font-size: 22px; font-weight: 900; letter-spacing: -.02em; }
+.auth-logo span { font-size: 14px; font-weight: 600; vertical-align: middle; margin-left: 6px; }
+.auth-eyebrow { font-size: 11px; letter-spacing: .14em; font-weight: 700; }
+.form-control:focus { box-shadow: 0 0 0 .2rem rgba(30,112,125,.16); }
+@media (max-width: 991.98px) { .auth-layout { max-width: 530px; border-radius: 16px; } }
+@media (max-width: 575.98px) { .auth-body { background: #fff; } .auth-layout { box-shadow:none; border-radius:0; } }

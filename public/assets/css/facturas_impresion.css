@@ -1,0 +1,30 @@
+/* GUÍA 11 - Estilos para detalle y exportación PDF desde el navegador */
+.comprobante-impresion{max-width:980px;margin:0 auto;padding:clamp(20px,4vw,38px)}
+.comprobante-marca{font-size:12px;letter-spacing:.12em;font-weight:800;color:#167c85;margin-bottom:7px}
+.etiqueta-comprobante{color:var(--bs-secondary-color);font-size:11px;text-transform:uppercase;letter-spacing:.09em;font-weight:750;margin-bottom:6px}
+.comprobante-totales{width:min(100%,300px);margin:0}
+.comprobante-totales>div{display:flex;justify-content:space-between;gap:20px;padding:7px 0}
+.comprobante-totales dt{font-weight:500}.comprobante-totales dd{font-variant-numeric:tabular-nums;margin:0;font-weight:650}
+.comprobante-totales .total{border-top:2px solid var(--bs-border-color);font-size:19px;font-weight:800}
+.comprobante-nota{border-top:1px solid var(--bs-border-color);padding-top:16px;margin-top:28px;color:var(--bs-secondary-color);font-size:11px}
+@page{size:A4;margin:14mm}
+@media print{
+  html,body{background:white!important;color:#171717!important;margin:0!important;padding:0!important}
+  .app-sidebar,.app-topbar,.app-footer,.no-imprimir,.skip-link{display:none!important}
+  .app-main{margin:0!important;display:block!important;min-height:0!important}
+  .app-content{margin:0!important;max-width:none!important;padding:0!important;width:100%!important}
+  .comprobante-impresion{width:100%!important;max-width:none!important;padding:0!important;border:none!important;box-shadow:none!important;border-radius:0!important;background:white!important}
+  .comprobante-impresion *{color:#171717!important;text-shadow:none!important}
+  .comprobante-impresion h1{color:#171717!important}
+  .comprobante-marca{color:#14666b!important}
+  .tabla-comprobante{font-size:11px!important;width:100%!important;border-collapse:collapse!important}
+  .tabla-comprobante thead{display:table-header-group}
+  .tabla-comprobante tr{break-inside:avoid;page-break-inside:avoid}
+  .tabla-comprobante th,.tabla-comprobante td{border-bottom:1px solid #d9dee3!important;padding:7px 5px!important}
+  .tabla-comprobante .text-nowrap{white-space:nowrap!important}
+  .table-responsive{overflow:visible!important}
+  .badge{border:1px solid #999!important;background:#fff!important;color:#333!important}
+  .comprobante-totales .total{border-top:2px solid #333!important}
+  .comprobante-nota{break-inside:avoid}
+  a[href]:after{content:none!important}
+}

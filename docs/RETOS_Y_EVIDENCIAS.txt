@@ -1,0 +1,19 @@
+RETOS AUTONOMOS (NO BORRES EL PROYECTO ORIGINAL)
+1. Cambia el título visual a "Mi sistema ADSO".
+2. Cambia solo el color de la tarjeta de bienvenida desde CSS.
+3. Agrega un cuarto indicador "Clientes" y marca "Guía 8".
+4. Modifica el texto visible mientras se realiza fetch().
+5. Investiga qué hace JSON_UNESCAPED_UNICODE.
+6. Prueba a desconectar Internet: compara CSS local con Bootstrap CDN.
+7. Ingresa desde el móvil (o emulador) y comprueba el menú.
+8. Captura el resultado de php -v, php -m y psql --version.
+9. Si php -v indica 8.4 u 8.6, investiga por qué la versión no coincide.
+10. Explica por qué la ruta app/ NO debe quedar expuesta por el servidor web.
+
+EVIDENCIAS PARA EL INSTRUCTOR
+- Captura de la estructura de carpetas en Sublime Text.
+- Salida de CMD con versión 8.5.x y ruta de php.ini.
+- Salida de PostgreSQL 18 y pg_isready.
+- Captura del panel escritorio y móvil.
+- Captura de la respuesta JSON desde /api/estado.php.
+- Reto autónomo realizado y explicación escrita breve.

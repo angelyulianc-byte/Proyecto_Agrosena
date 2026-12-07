@@ -1,0 +1,13 @@
+# Documentación oficial consultada (revisión: 28 noviembre 2026)
+- PHP PDO y conexiones: https://www.php.net/manual/es/pdo.connections.php
+- PHP PDO PostgreSQL: https://www.php.net/manual/es/ref.pdo-pgsql.php
+- DSN PostgreSQL: https://www.php.net/manual/es/ref.pdo-pgsql.connection.php
+- PDO::prepare: https://www.php.net/manual/es/pdo.prepare.php
+- PDOStatement::execute: https://www.php.net/manual/es/pdostatement.execute.php
+- PDO errores: https://www.php.net/manual/es/pdo.error-handling.php
+- PostgreSQL 18 CREATE ROLE: https://www.postgresql.org/docs/18/sql-createrole.html
+- PostgreSQL 18 GRANT: https://www.postgresql.org/docs/18/sql-grant.html
+- PostgreSQL 18 esquemas: https://www.postgresql.org/docs/18/ddl-schemas.html
+- PostgreSQL 18 autenticación: https://www.postgresql.org/docs/18/auth-password.html
+- Bootstrap 5.3: https://getbootstrap.com/docs/5.3/
+- MDN fetch: https://developer.mozilla.org/es/docs/Web/API/Fetch_API/Using_Fetch

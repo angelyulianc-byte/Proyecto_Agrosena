@@ -1,0 +1,7 @@
+-- SOLO EXPLICACIÓN PARA EL APRENDIZ - NO EJECUTAR AUTOMÁTICAMENTE.
+-- PostgreSQL 18: DELETE físico, no equivale a cambiar activo a FALSE.
+-- Si ejecutaras esto con el rol adminadso, afectaría datos reales.
+-- DELETE FROM public.productos WHERE id = 99 RETURNING id, codigo;
+-- SIN WHERE borrarías todos los registros visibles al rol.
+-- Si existe un detalle_factura o movimiento, ON DELETE RESTRICT lo impide.
+-- Para practicar, crear una copia de la base en un laboratorio independiente.
